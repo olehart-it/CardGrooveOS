@@ -2,6 +2,8 @@
 
 **Capture sounds. Create beats. Make music anywhere.**
 
+![CardGroove OS — Pocket Sampler and Groovebox](images/cardgroove-hero.png)
+
 Pocket sampler and groovebox for the M5Stack Cardputer ADV.
 
 CardGroove OS is a standalone music production environment designed for portable sampling, beatmaking, and creative experimentation without requiring a computer, smartphone, or internet connection.
@@ -9,6 +11,15 @@ CardGroove OS is a standalone music production environment designed for portable
 **Current version: v0.3.4 Alpha**
 
 Independently developed and maintained by olehart-it. Tested on physical M5Stack Cardputer ADV hardware.
+
+## Interface
+
+| Sequencer | Sampler | Library |
+|---|---|---|
+| ![Sequencer](images/sequencer.png) | ![Sampler](images/sampler.png) | ![Library](images/library.png) |
+| Create beats and edit patterns in real time. | Capture, trim, and prepare your own sounds. | Manage projects, recordings, and samples. |
+
+*AI-enhanced product photography based on the actual device. Some visual details may differ from the real interface.*
 
 ## Features
 
@@ -81,7 +92,9 @@ No full-flash erase or microSD card formatting is required.
 | `samples/` | Audio samples |
 | `scripts/` | Development and testing utilities |
 | `test/` | Automated host tests |
+| `images/` | Product photography |
 | `.github/` | GitHub configuration and issue templates |
+| `.gitignore` | Git exclusion rules |
 | `platformio.ini` | Build configuration |
 | `CHANGELOG.md` | Version history |
 | `CONTRIBUTING.md` | Community participation guidelines |
