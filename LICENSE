@@ -35,6 +35,8 @@ This exception does not permit the commercial distribution or sale of the Softwa
 
 Third-party libraries, dependencies, and other separately licensed components remain subject to their respective licenses. Nothing in this license overrides or restricts rights granted under those licenses.
 
+Notwithstanding any other provision of this license, recipients may modify the combined software for their own use, relink it with modified LGPL-covered libraries, and reverse engineer it for debugging such modifications, as required by the GNU Lesser General Public License.
+
 6. COMMERCIAL LICENSING
 
 Commercial use or distribution of the Software requires a separate written agreement with the copyright holder.
